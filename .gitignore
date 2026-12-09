@@ -1,0 +1,4 @@
+# Never publish signing secrets.
+*.jks
+*.keystore
+key.properties

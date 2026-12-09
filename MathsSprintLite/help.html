@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maths Sprint Lite – Help</title>
+<style>
+  :root { --primary:#4f5a92; --accent:#765470; --bg:#fbf8ff; --card:#f1effa; --text:#1b1b21; --muted:#5a5a66; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+  header { background:linear-gradient(135deg,var(--primary),var(--accent)); color:#fff; padding:40px 20px; text-align:center; }
+  header h1 { margin:0 0 6px; font-size:2rem; }
+  header p { margin:0; opacity:.9; }
+  main { max-width:1000px; margin:0 auto; padding:8px 20px 48px; }
+  nav { background:var(--card); border-radius:14px; padding:14px 20px; margin:24px 0; }
+  nav a { color:var(--primary); text-decoration:none; margin-right:14px; white-space:nowrap; display:inline-block; }
+  nav a:hover { text-decoration:underline; }
+  section { margin:40px 0; }
+  h2 { color:var(--primary); border-bottom:2px solid var(--card); padding-bottom:6px; }
+  .step { display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap; }
+  .step .text { flex:1 1 320px; min-width:0; }
+  figure { margin:0; flex:0 0 auto; width:240px; max-width:100%; }
+  figure img { width:100%; height:auto; border-radius:18px; border:1px solid #d6d3e2; box-shadow:0 4px 14px rgba(0,0,0,.12); display:block; }
+  figcaption { font-size:.85rem; color:var(--muted); text-align:center; margin-top:6px; }
+  .pair { display:flex; gap:16px; flex-wrap:wrap; }
+  .pair figure { width:200px; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #e0dde9; vertical-align:top; }
+  th { background:var(--card); }
+  .tip { background:var(--card); border-left:4px solid var(--primary); padding:10px 14px; border-radius:8px; margin:14px 0; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:24px 20px 40px; }
+  a { color:var(--primary); }
+  @media (max-width:640px) {
+    header h1 { font-size:1.6rem; }
+    .step { flex-direction:column; align-items:center; }
+    .step .text { flex-basis:auto; width:100%; }
+    figure, .pair figure { width:min(260px,70vw); }
+    .pair { justify-content:center; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Maths Sprint Lite – Help</h1>
+  <p>Faster. Sharper. Every day. A mental-maths practice app.</p>
+</header>
+<main>
+  <nav aria-label="Contents">
+    <a href="#start">Getting started</a>
+    <a href="#home">Home</a>
+    <a href="#digits">Digit combinations</a>
+    <a href="#custom">Custom test</a>
+    <a href="#test">Taking a test</a>
+    <a href="#results">Results</a>
+    <a href="#stats">Top 5</a>
+    <a href="#ads">Remove ads</a>
+    <a href="#about">About &amp; feedback</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section id="start">
+    <h2>Getting started</h2>
+    <div class="step">
+      <div class="text">
+        <p>When you open the app, a short loading page appears and then the <strong>Home</strong> page opens.</p>
+        <p>The bar at the bottom has four tabs:</p>
+        <table>
+          <tr><th>Home</th><td>Quick tests: pick a time and what to practise.</td></tr>
+          <tr><th>Custom</th><td>Choose your own largest numbers, answer type, question count, style and marking.</td></tr>
+          <tr><th>Stats</th><td>Your top 5 scores.</td></tr>
+          <tr><th>About</th><td>About the app, feedback, this help page and the privacy policy.</td></tr>
+        </table>
+        <div class="tip">The app remembers your last settings on Home and Custom, so you do not need to set them up again each time.</div>
+      </div>
+      <figure><img src="images/01-loading.png" alt="Loading page of Maths Sprint Lite" loading="lazy"><figcaption>Loading page</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="home">
+    <h2>Home – a quick test</h2>
+    <div class="step">
+      <div class="text">
+        <ol>
+          <li><strong>Choose a time limit:</strong> 2, 5, 7 or 10 minutes (2 minutes is the default).</li>
+          <li><strong>Switch on the operations</strong> you want to practise. Addition is on to begin with.</li>
+          <li>Tap <strong>Start test</strong>.</li>
+        </ol>
+        <p>Available operations: Addition, Subtraction, Multiplication, Division, Square, Cube, Square root and Cube root. You can switch on several at once; questions are then mixed.</p>
+        <p>If no operation is switched on, the Start button is disabled until you pick one.</p>
+      </div>
+      <figure><img src="images/02-home.png" alt="Home page with time limit and operations" loading="lazy"><figcaption>Home page</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="digits">
+    <h2>Digit combinations (Home)</h2>
+    <div class="step">
+      <div class="text">
+        <p>On the Home page, each operation has its own digit choices, so you can be comfortable with 2-digit addition but still practise 1-digit multiplication.</p>
+        <p>Switch an operation on and its chips appear. You can <strong>tick more than one</strong>, for example <em>1 + 1</em> and <em>2 + 2</em> together, and the questions will mix them at random. At least one combination always stays ticked.</p>
+        <table>
+          <tr><th>Add / Subtract / Multiply</th><td>Digits in the first and second number (e.g. 3 × 2 is a 3-digit number times a 2-digit number).</td></tr>
+          <tr><th>Divide</th><td>First number: digits in the answer. Second number: digits in the divisor.</td></tr>
+          <tr><th>Square, cube and roots</th><td>Number of digits in the number.</td></tr>
+        </table>
+        <p>In subtraction, the number taken away is always smaller than the first number.</p>
+      </div>
+      <figure><img src="images/03-home-multi.png" alt="Addition with more than one digit combination selected" loading="lazy"><figcaption>Several combinations ticked</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="custom">
+    <h2>Custom test</h2>
+    <div class="step">
+      <div class="text">
+        <p>The Custom tab has the same operations, but instead of digit choices you <strong>type the largest numbers</strong> you want. For example, <em>50 + 20</em> in the boxes gives a first number from 1 to 50 and a second number from 1 to 20.</p>
+        <table>
+          <tr><th>Add / Multiply</th><td>Largest first and second number.</td></tr>
+          <tr><th>Subtract</th><td>Largest first and second number. The second is always smaller than the first.</td></tr>
+          <tr><th>Divide</th><td>Largest number to divide, and largest divisor. Answers are always whole numbers.</td></tr>
+          <tr><th>Square and cube</th><td>Largest number.</td></tr>
+          <tr><th>Square root and cube root</th><td>Largest number under the root sign.</td></tr>
+        </table>
+        <p>An empty box uses the starting value shown faintly in it. In Combined and Complex questions your limits apply to the numbers, but a result along the way can be larger.</p>
+        <p>You can also set:</p>
+        <table>
+          <tr><th>Time limit</th><td>1, 5, 10, 15, 20 or 30 minutes.</td></tr>
+          <tr><th>Answer type</th><td><strong>Type the answer</strong>, or <strong>Multiple choice</strong>.</td></tr>
+          <tr><th>Number of questions</th><td>No limit, or a fixed number. The test ends when time is up or the questions are answered, whichever comes first.</td></tr>
+          <tr><th>Question style</th><td><strong>Direct</strong>: one operation per question (7 + 5). <strong>Combined</strong> and <strong>Complex</strong>: questions that mix more than one operation.</td></tr>
+          <tr><th>Marks per question</th><td>Marks for a correct answer and any penalty for a wrong one, for example +1 / −0.25.</td></tr>
+        </table>
+        <p>Scroll down on the page to see all of the options, then tap <strong>Start test</strong>. Your numbers and choices are remembered for next time.</p>
+      </div>
+      <figure><img src="images/04-custom.png" alt="Custom test page" loading="lazy"><figcaption>Custom test page</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="test">
+    <h2>Taking a test</h2>
+    <div class="step">
+      <div class="text">
+        <ul>
+          <li>The <strong>timer</strong> is at the top left. The ✓ and ✗ counters show your right and wrong answers so far.</li>
+          <li>Type your answer and tap <strong>Submit</strong>. In multiple-choice tests, tap one of the options.</li>
+          <li>The same question is never asked twice in a row.</li>
+          <li>A short <strong>vibration</strong> tells you when an answer was wrong.</li>
+          <li><strong>End test</strong> finishes the test early and shows your results.</li>
+          <li>Pressing Back asks <em>Leave this test?</em> The timer is paused while that question is shown.</li>
+        </ul>
+      </div>
+      <figure><img src="images/05-practice.png" alt="A question being answered" loading="lazy"><figcaption>A test in progress</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="results">
+    <h2>Results</h2>
+    <div class="step">
+      <div class="text">
+        <p>When the test ends you see your total marks, questions attempted, correct and incorrect answers, accuracy, the time taken and the average time per question.</p>
+        <p>Below that, <strong>Wrong answers</strong> lists each question you got wrong, with your answer and the correct one. The list is not saved, so look through it before you leave the page.</p>
+        <p>If your score is one of your five best, the page says so and shows your rank.</p>
+        <p><strong>View top 5</strong> opens your best scores. <strong>New test</strong> returns to the start.</p>
+      </div>
+      <figure><img src="images/06-results.png" alt="Results page" loading="lazy"><figcaption>Results page</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2>Top 5 performances</h2>
+    <div class="step">
+      <div class="text">
+        <p>The <strong>Stats</strong> tab lists your five best scores with the number correct, accuracy, test length and date. They are saved on your phone and are still there after you close the app.</p>
+        <p>Tap <strong>Clear</strong> to delete the list and start fresh.</p>
+      </div>
+      <figure><img src="images/07-stats.png" alt="Top 5 performances list" loading="lazy"><figcaption>Top 5 scores</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="ads">
+    <h2>Remove ads</h2>
+    <p>The app is free and shows a banner ad at the top. You can <strong>pay once</strong> through Google Play to remove ads for good. All features stay free either way.</p>
+    <ol>
+      <li>Open the <strong>About</strong> tab (or tap <strong>Remove ads</strong> at the top of the Home page).</li>
+      <li>Tap the <strong>Remove ads</strong> button and complete the payment in Google Play.</li>
+    </ol>
+    <p>After reinstalling or changing phones, use the same Google account. If ads still show, tap <strong>Restore purchase</strong> on the About tab. A pending payment removes ads once Google Play confirms it.</p>
+  </section>
+
+  <section id="about">
+    <h2>About and feedback</h2>
+    <div class="step">
+      <div class="text">
+        <p>Maths Sprint Lite is made to build mental calculation speed through practice, for school and college students, abacus students and people preparing for competitive exams.</p>
+        <p>The <strong>About</strong> tab also has a <strong>feedback</strong> section to email suggestions or problems, and links to this help page and the <a href="index.html">Privacy Policy</a>.</p>
+      </div>
+      <figure><img src="images/08-about.png" alt="About page" loading="lazy"><figcaption>About page</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Does the app need an internet connection?</h3>
+    <p>Not for practising: tests run entirely on your phone. The internet is used when you open a link such as this page or the privacy policy, to load ads, and to buy or restore Remove Ads.</p>
+    <h3>Where are my scores and settings kept?</h3>
+    <p>Only on your device. Uninstalling the app or clearing its data removes them.</p>
+    <h3>Why can't I switch off the last digit combination on Home?</h3>
+    <p>Each switched-on operation needs at least one digit combination to make questions from.</p>
+    <h3>Why is the Start button disabled?</h3>
+    <p>No operation is switched on. Switch on at least one.</p>
+    <h3>How do I send feedback?</h3>
+    <p>Use the feedback option on the About tab, or email <a href="mailto:cloud9ngo@gmail.com">cloud9ngo@gmail.com</a>.</p>
+  </section>
+</main>
+<footer>
+  Maths Sprint Lite · <a href="index.html">Privacy Policy</a>
+</footer>
+</body>
+</html>
