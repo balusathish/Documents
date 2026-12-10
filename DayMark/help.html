@@ -24,6 +24,11 @@
   pre { background:var(--card); padding:12px 14px; border-radius:10px; overflow-x:auto; }
   .tip { background:var(--card); border-left:4px solid var(--primary); padding:10px 14px; border-radius:8px; margin:14px 0; }
   .dot { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; vertical-align:middle; }
+  figure.shot { float:right; width:230px; margin:0 0 16px 24px; }
+  figure.shot img { width:100%; height:auto; border-radius:18px; border:1px solid #d6d0c2; box-shadow:0 4px 14px rgba(0,0,0,.14); display:block; }
+  figure.shot figcaption { font-size:.85rem; color:var(--muted); text-align:center; margin-top:6px; }
+  section::after { content:""; display:block; clear:both; }
+  @media (max-width:640px) { figure.shot { float:none; margin:12px auto; width:min(260px,70vw); } }
   footer { text-align:center; color:var(--muted); font-size:.9rem; padding:24px 20px 40px; }
   a { color:var(--primary); }
   @media (prefers-color-scheme: dark) {
@@ -53,6 +58,7 @@
 
   <section id="start">
     <h2>Getting started</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa0002fb70)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p>Day Mark keeps your important dates in one place: birthdays, wedding
     anniversaries, death anniversaries and any other kind you create. There is no
     sign-up and no login. Everything is stored on your phone and the app works
@@ -62,6 +68,7 @@
 
   <section id="home">
     <h2>Home – your month at a glance</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa00039d80)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p>Home lists every event in the selected month, in date order. Each card shows
     the date, the name, the event type and, when the year is known, the year and the
     number of completed years in brackets, for example <em>Birthday (30)</em>.</p>
@@ -76,6 +83,7 @@
 
   <section id="add">
     <h2>Add an event</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa00027cf8)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <ol>
       <li>Tap <strong>+</strong>.</li>
       <li>Enter the <strong>name</strong> (required), for example <em>Rahul</em> or <em>Anu &amp; Raj</em>.</li>
@@ -102,6 +110,7 @@
 
   <section id="details">
     <h2>Details, edit and delete</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa00027d58)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p>Tap any event card to open its details: type, full original date, completed
     years as of today, repeat setting and notes. Use the pencil to <strong>edit</strong>
     and the bin to <strong>delete</strong>. Deleting asks you to confirm first.</p>
@@ -109,6 +118,7 @@
 
   <section id="types">
     <h2>Event types</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa0002fa50)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p>Three types are built in:</p>
     <p>
       <span class="dot" style="background:#5b8fd0"></span>Birthday &nbsp;
@@ -124,6 +134,7 @@
 
   <section id="csv">
     <h2>Import and export (backup)</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa0002fab0)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p><strong>Export</strong> (Settings &rarr; Export events) creates one CSV file with all
     your events and opens the share sheet, so you can save it to Drive, email it to
     yourself or keep it as a backup.</p>
@@ -155,6 +166,7 @@ Anu,20,12,,Birthday,TRUE,</pre>
 
   <section id="feedback">
     <h2>Feedback</h2>
+    <figure class="shot"><img src="images/ARRAY(0xa0002fb10)" alt="" loading="lazy"><figcaption></figcaption></figure>
     <p>Settings has a Feedback section with <strong>Send email</strong> and
     <strong>Copy email</strong> buttons. You can also write directly to
     <a href="mailto:cloud9ngo@gmail.com">cloud9ngo@gmail.com</a>. We read every message.</p>
