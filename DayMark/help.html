@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Day Mark – Help</title>
 <style>
-  :root { --primary:#5b63b7; --accent:#d08f4e; --bg:#f8f5ef; --card:#efeadf; --text:#2e2c29; --muted:#6b665e; }
+  :root { --primary:#b8325f; --accent:#ffb240; --bg:#f8f5ef; --card:#efeadf; --text:#2e2c29; --muted:#6b665e; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
-  header { background:linear-gradient(135deg,var(--primary),#7a6bb0); color:#fff; padding:40px 20px; text-align:center; }
+  header { background:linear-gradient(135deg,#b8325f,#e0794f); color:#fff; padding:40px 20px; text-align:center; }
   header h1 { margin:0 0 6px; font-size:2rem; }
   header p { margin:0; opacity:.92; }
   main { max-width:860px; margin:0 auto; padding:8px 20px 48px; }
@@ -32,7 +32,7 @@
   footer { text-align:center; color:var(--muted); font-size:.9rem; padding:24px 20px 40px; }
   a { color:var(--primary); }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#1f1e1c; --card:#2b2a27; --text:#e7e2d8; --muted:#b4aea3; --primary:#a9aee8; }
+    :root { --bg:#1f1e1c; --card:#2b2a27; --text:#e7e2d8; --muted:#b4aea3; --primary:#f08ba8; }
     th, td { border-color:#45423d; }
   }
 </style>
@@ -58,7 +58,7 @@
 
   <section id="start">
     <h2>Getting started</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa0002fb70)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/07-home-dark.png" alt="Dark theme (Settings)" loading="lazy"><figcaption>Dark theme (Settings)</figcaption></figure>
     <p>Day Mark keeps your important dates in one place: birthdays, wedding
     anniversaries, death anniversaries and any other kind you create. There is no
     sign-up and no login. Everything is stored on your phone and the app works
@@ -68,7 +68,7 @@
 
   <section id="home">
     <h2>Home – your month at a glance</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa00039d80)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/01-home.png" alt="Home: December with today highlighted" loading="lazy"><figcaption>Home: December with today highlighted</figcaption></figure>
     <p>Home lists every event in the selected month, in date order. Each card shows
     the date, the name, the event type and, when the year is known, the year and the
     number of completed years in brackets, for example <em>Birthday (30)</em>.</p>
@@ -76,14 +76,14 @@
       <tr><th>&lsaquo; &rsaquo; arrows</th><td>Go to the previous or next month.</td></tr>
       <tr><th>Today</th><td>Jump back to the current month (shown when you are in another month).</td></tr>
       <tr><th>Search (magnifier)</th><td>Type a name to find matching events from any month. Tap the cross to close.</td></tr>
-      <tr><th>Settings (gear)</th><td>Event types, import/export, dark theme, remove ads, feedback.</td></tr>
+      <tr><th>Settings (gear)</th><td>Dark theme, event types, import/export, and About (remove ads, feedback, help).</td></tr>
       <tr><th>TODAY badge</th><td>Events falling on today's date have a coloured border, a tinted background and a TODAY badge. All of today's events are highlighted. Today is taken from your phone's date.</td></tr>
     </table>
   </section>
 
   <section id="add">
     <h2>Add an event</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa00027cf8)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/02-add-edit.png" alt="Add or edit an event" loading="lazy"><figcaption>Add or edit an event</figcaption></figure>
     <ol>
       <li>Tap <strong>+</strong>.</li>
       <li>Enter the <strong>name</strong> (required), for example <em>Rahul</em> or <em>Anu &amp; Raj</em>.</li>
@@ -110,7 +110,7 @@
 
   <section id="details">
     <h2>Details, edit and delete</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa00027d58)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/03-details.png" alt="Event details" loading="lazy"><figcaption>Event details</figcaption></figure>
     <p>Tap any event card to open its details: type, full original date, completed
     years as of today, repeat setting and notes. Use the pencil to <strong>edit</strong>
     and the bin to <strong>delete</strong>. Deleting asks you to confirm first.</p>
@@ -118,7 +118,7 @@
 
   <section id="types">
     <h2>Event types</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa0002fa50)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/04-event-types.png" alt="Built-in and your own event types" loading="lazy"><figcaption>Built-in and your own event types</figcaption></figure>
     <p>Three types are built in:</p>
     <p>
       <span class="dot" style="background:#5b8fd0"></span>Birthday &nbsp;
@@ -134,7 +134,7 @@
 
   <section id="csv">
     <h2>Import and export (backup)</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa0002fab0)" alt="" loading="lazy"><figcaption></figcaption></figure>
+    <figure class="shot"><img src="images/05-import-preview.png" alt="Import preview with errors and duplicates" loading="lazy"><figcaption>Import preview with errors and duplicates</figcaption></figure>
     <p><strong>Export</strong> (Settings &rarr; Export events) creates one CSV file with all
     your events and opens the share sheet, so you can save it to Drive, email it to
     yourself or keep it as a backup.</p>
@@ -156,19 +156,20 @@ Anu,20,12,,Birthday,TRUE,</pre>
 
   <section id="ads">
     <h2>Remove ads</h2>
+    <figure class="shot"><img src="images/06-settings.png" alt="Settings" loading="lazy"><figcaption>Settings</figcaption></figure>
     <p>The free version shows a banner ad at the top of every page and has every
-    feature. To remove ads for good, open <strong>Settings &rarr; Remove ads</strong> and buy
-    it once through Google Play. There is no subscription.</p>
+    feature. To remove ads for good, open <strong>Settings &rarr; About Day Mark</strong> and tap <strong>Remove ads</strong> to buy
+    it once through Google Play (Settings also has a shortcut). There is no subscription.</p>
     <p>If you reinstall the app or move to a new phone, the purchase is restored
     automatically when you are signed in to the same Google account. If it is not,
-    tap <strong>Settings &rarr; Restore purchase</strong>.</p>
+    tap <strong>Restore purchase</strong> on the same About page.</p>
   </section>
 
   <section id="feedback">
     <h2>Feedback</h2>
-    <figure class="shot"><img src="images/ARRAY(0xa0002fb10)" alt="" loading="lazy"><figcaption></figcaption></figure>
-    <p>Settings has a Feedback section with <strong>Send email</strong> and
-    <strong>Copy email</strong> buttons. You can also write directly to
+    <figure class="shot"><img src="images/08-about.png" alt="About: remove ads, feedback, help and privacy" loading="lazy"><figcaption>About: remove ads, feedback, help and privacy</figcaption></figure>
+    <p>The About page (Settings &rarr; About Day Mark) has a Feedback card with <strong>Send email</strong> and
+    <strong>Copy email</strong> buttons, plus links to this Help page and the Privacy Policy. You can also write directly to
     <a href="mailto:cloud9ngo@gmail.com">cloud9ngo@gmail.com</a>. We read every message.</p>
     <p>See also the <a href="index.html">Privacy Policy</a>.</p>
   </section>
