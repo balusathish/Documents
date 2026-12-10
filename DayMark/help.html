@@ -47,6 +47,7 @@
     <a href="#start">Getting started</a>
     <a href="#home">Home</a>
     <a href="#add">Add an event</a>
+    <a href="#notify">Reminders</a>
     <a href="#years">Years &amp; repeating</a>
     <a href="#details">Details, edit, delete</a>
     <a href="#types">Event types</a>
@@ -76,7 +77,8 @@
       <tr><th>&lsaquo; &rsaquo; arrows</th><td>Go to the previous or next month.</td></tr>
       <tr><th>Today</th><td>Jump back to the current month (shown when you are in another month).</td></tr>
       <tr><th>Search (magnifier)</th><td>Type a name to find matching events from any month. Tap the cross to close.</td></tr>
-      <tr><th>Settings (gear)</th><td>Dark theme, event types, import/export, and About (remove ads, feedback, help).</td></tr>
+      <tr><th>Info (i)</th><td>The About page: remove ads, feedback, help and privacy policy.</td></tr>
+      <tr><th>Settings (gear)</th><td>Dark theme, reminder time, event types, and import/export.</td></tr>
       <tr><th>TODAY badge</th><td>Events falling on today's date have a coloured border, a tinted background and a TODAY badge. All of today's events are highlighted. Today is taken from your phone's date.</td></tr>
     </table>
   </section>
@@ -90,11 +92,23 @@
       <li>Enter the <strong>Day (DD)</strong> and <strong>Month (MM)</strong> as numbers. The <strong>Year (YYYY)</strong> is optional.</li>
       <li>Choose the <strong>event type</strong>.</li>
       <li>Leave <strong>Repeat yearly</strong> on for events that come every year, or turn it off for a one-time event.</li>
+      <li>Tick <strong>Send notification</strong> if you want a phone reminder on the day.</li>
       <li>Add <strong>notes</strong> if you like, then tap <strong>Save</strong>.</li>
     </ol>
     <p>The date is checked before saving, using the normal calendar. For example,
     31 April is rejected, and 29 February is accepted only in a leap year when you
     give a year.</p>
+  </section>
+
+  <section id="notify">
+    <h2>Reminders (notifications)</h2>
+    <p>Tick <strong>Send notification</strong> when adding or editing an event and Day Mark will send a notification to your phone on that day, for example <em>Today: Rahul – Birthday (31)</em>. The first time you tick it, Android asks permission to show notifications; tap <strong>Allow</strong>.</p>
+    <table>
+      <tr><th>When</th><td>At 9:00 AM by default. Change it in <strong>Settings &rarr; Reminder time</strong>; it applies to all reminders. Android may deliver it a few minutes late to save battery.</td></tr>
+      <tr><th>Repeating events</th><td>The reminder comes every year. One-time events remind you once.</td></tr>
+      <tr><th>Works offline</th><td>Reminders are created on your phone, with no internet and no account.</td></tr>
+    </table>
+    <div class="tip">If reminders do not appear, check that notifications are allowed for Day Mark in your phone settings, and open the app once after installing or restarting a phone that aggressively closes apps.</div>
   </section>
 
   <section id="years">
@@ -135,21 +149,21 @@
   <section id="csv">
     <h2>Import and export (backup)</h2>
     <figure class="shot"><img src="images/05-import-preview.png" alt="Import preview with errors and duplicates" loading="lazy"><figcaption>Import preview with errors and duplicates</figcaption></figure>
-    <p><strong>Export</strong> (Settings &rarr; Export events) creates one CSV file with all
-    your events and opens the share sheet, so you can save it to Drive, email it to
-    yourself or keep it as a backup.</p>
+    <p><strong>Export</strong> (Settings &rarr; Export events) shows all your events with tick boxes. Everything is ticked to start with; untick the ones you do not want, or use <em>Clear all</em> and tick just a few (the search box helps). Tap <strong>Export N</strong> to create one CSV file with the chosen events and open the share sheet, so you can save it to Drive, email it or keep it as a backup.</p>
+    <figure class="shot" style="clear:right"><img src="images/09-export-select.png" alt="Choose events to export" loading="lazy"><figcaption>Choose events to export</figcaption></figure>
     <p><strong>Import</strong> (Settings &rarr; Import events) lets you pick a CSV file. A preview
     shows every row first, with errors explained and duplicates marked. Turn
     <em>Skip duplicates</em> on to avoid adding events you already have, then tap
     <strong>Import</strong>.</p>
     <p>File columns:</p>
-<pre>Name,Day,Month,Year,Type,RepeatYearly,Notes
-Rahul,15,12,1995,Birthday,TRUE,Likes cake
-Anu,20,12,,Birthday,TRUE,</pre>
+<pre>Name,Day,Month,Year,Type,RepeatYearly,Notes,Notify
+Rahul,15,12,1995,Birthday,TRUE,Likes cake,TRUE
+Anu,20,12,,Birthday,TRUE,,FALSE</pre>
     <table>
       <tr><th>Year</th><td>Leave blank if unknown. A blank year stays blank; the current year is never filled in.</td></tr>
       <tr><th>Type</th><td>Birthday, Wedding or Death, or the name of one of your own types. A type name the app does not know is created automatically.</td></tr>
       <tr><th>RepeatYearly</th><td>TRUE or FALSE. One-time events (FALSE) need a year.</td></tr>
+      <tr><th>Notify</th><td>Optional. TRUE turns on the reminder notification for that event.</td></tr>
     </table>
     <div class="tip">An event counts as a duplicate when name, day, month, year and type all match.</div>
   </section>
@@ -158,8 +172,8 @@ Anu,20,12,,Birthday,TRUE,</pre>
     <h2>Remove ads</h2>
     <figure class="shot"><img src="images/06-settings.png" alt="Settings" loading="lazy"><figcaption>Settings</figcaption></figure>
     <p>The free version shows a banner ad at the top of every page and has every
-    feature. To remove ads for good, open <strong>Settings &rarr; About Day Mark</strong> and tap <strong>Remove ads</strong> to buy
-    it once through Google Play (Settings also has a shortcut). There is no subscription.</p>
+    feature. To remove ads for good, tap the <strong>info (i)</strong> button on Home and then <strong>Remove ads</strong> to buy
+    it once through Google Play. There is no subscription.</p>
     <p>If you reinstall the app or move to a new phone, the purchase is restored
     automatically when you are signed in to the same Google account. If it is not,
     tap <strong>Restore purchase</strong> on the same About page.</p>
@@ -168,7 +182,7 @@ Anu,20,12,,Birthday,TRUE,</pre>
   <section id="feedback">
     <h2>Feedback</h2>
     <figure class="shot"><img src="images/08-about.png" alt="About: remove ads, feedback, help and privacy" loading="lazy"><figcaption>About: remove ads, feedback, help and privacy</figcaption></figure>
-    <p>The About page (Settings &rarr; About Day Mark) has a Feedback card with <strong>Send email</strong> and
+    <p>The About page (the <strong>info (i)</strong> button on Home) has a Feedback card with <strong>Send email</strong> and
     <strong>Copy email</strong> buttons, plus links to this Help page and the Privacy Policy. You can also write directly to
     <a href="mailto:cloud9ngo@gmail.com">cloud9ngo@gmail.com</a>. We read every message.</p>
     <p>See also the <a href="index.html">Privacy Policy</a>.</p>
@@ -176,8 +190,8 @@ Anu,20,12,,Birthday,TRUE,</pre>
 
   <section id="faq">
     <h2>Frequently asked questions</h2>
-    <p><strong>Does Day Mark send me reminders or notifications?</strong><br>
-    Not in this version. Open the app to see the month, with today's events highlighted.</p>
+    <p><strong>Does Day Mark send me reminders?</strong><br>
+    Yes, for events where you tick <em>Send notification</em>. See <a href="#notify">Reminders</a>. Other events are just highlighted when you open the app.</p>
     <p><strong>Where is my data stored?</strong><br>
     Only on your phone. Use Export to keep a backup file.</p>
     <p><strong>I got a new phone. How do I move my events?</strong><br>
